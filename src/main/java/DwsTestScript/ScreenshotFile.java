@@ -1,0 +1,5 @@
+package DwsTestScript;
+
+class ScreenshotFile {
+
+}

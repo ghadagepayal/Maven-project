@@ -1,0 +1,5 @@
+package Assertions;
+
+class HardAssertMethods {
+
+}
